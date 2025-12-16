@@ -37,7 +37,7 @@
     "recharts": "^2.15.1",
     "rrule": "^2.8.1",
     "swr": "^2.3.3",
-    "systeminformation": "^5.25.11",
+    "systeminformation": "^5.27.14",
     "tough-cookie": "^5.1.2",
     "urbackup-server-api": "^0.8.9",
     "winston": "^3.17.0",
